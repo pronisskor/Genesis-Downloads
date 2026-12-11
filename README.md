@@ -4,7 +4,14 @@
 
 **[Genesis 설치파일 다운로드](https://github.com/pronisskor/Genesis-Downloads/releases/latest/download/Genesis-Setup.exe)**
 
-현재 버전: **0.1.20** · Windows x64 · 설치파일 약 **95.6MB**
+현재 버전: **0.1.22** · Windows x64 · 설치파일 약 **95.6MB**
+
+## 영상 화면 비율
+
+- 가로: **16:9 · 4:3 · 3:2 · 2:1**
+- 정사각형·세로: **1:1 · 1:2 · 3:4 · 4:5 · 9:16**
+
+하단 설정과 고급설정에서 같은 비율을 선택할 수 있습니다.
 
 ## 설치 방법
 
