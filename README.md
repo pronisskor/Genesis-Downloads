@@ -16,9 +16,11 @@
 
 ## 첫 번째 영상 실습 자료
 
-**[실습 자료 ZIP 다운로드](https://github.com/pronisskor/Genesis-Downloads/releases/download/first-video-kit-v1/Genesis-First-Video-Kit.zip)** · 약 2.4MB
+**[실습 자료 ZIP 다운로드](https://github.com/pronisskor/Genesis-Downloads/raw/refs/heads/main/Genesis-Basic-Example-Materials-v15.zip)** · v15 · 약 1.3MB
 
-영상에서 사용한 사진 2장, 세 장면의 긍정·부정 프롬프트와 설정, ChatGPT 프로젝트 등록자료를 함께 제공합니다. 압축을 푼 뒤 00_먼저_읽어주세요.txt를 확인하세요.
+영상 실습용 이미지와 프롬프트, 참고 자료를 담았습니다. ZIP 파일의 압축을 풀어 사용하세요.
+
+파일 확인용 SHA-256은 [Genesis-Basic-Example-Materials-v15.sha256](Genesis-Basic-Example-Materials-v15.sha256)에서 확인할 수 있습니다.
 
 ## 설치 방법
 
@@ -42,4 +44,4 @@
 - 각 릴리스의 `SHA256SUMS.txt`에서 설치파일의 SHA-256을 확인할 수 있습니다.
 - `release-info.json`에는 앱 버전·빌드 번호·설치파일 정보가 들어 있습니다.
 
-이 저장소는 설치파일과 실습 자료 다운로드용입니다. 별도 제품 원본 소스·개인 설정·프로젝트·모델 파일은 올리지 않습니다. 자동 생성 소스 압축파일에는 이 저장소의 다운로드 안내 문서만 들어 있습니다.
+이 저장소는 설치파일과 실습 자료 다운로드용입니다. 별도 제품 원본 소스·개인 설정·프로젝트·모델 파일은 올리지 않습니다. 자동 생성 소스 압축파일에는 다운로드 안내와 실습 자료가 들어 있습니다.
